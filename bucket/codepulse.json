@@ -1,13 +1,13 @@
 {
-  "version": "3.3.0",
+  "version": "3.3.1",
   "description": "Windows-native & self-hostable AI Code Intelligence, Universal Forge Review, AST+SAST & 44-Tool MCP Verification Platform.",
   "homepage": "https://github.com/codepulse-oss/CodePulse",
   "license": "AGPL-3.0-only",
   "depends": {
     "nodejs": "main/nodejs"
   },
-  "url": "https://github.com/codepulse-oss/CodePulse/releases/download/v3.3.0/CodePulse-Portable-3.3.0-x64.exe#/codepulse-desktop.exe",
-  "hash": "33294375d7211bfad73f0e0ba5e9079b4ffe960fc4930a7dfe0608d84dec3240",
+  "url": "https://github.com/codepulse-oss/CodePulse/releases/download/v3.3.1/CodePulse-Portable-3.3.1-x64.exe",
+  "hash": "f829daf8e93475f7307f49cdfd76cd8341e4edad47a754b93950e7c41fd7a3c",
   "bin": "codepulse-desktop.exe",
   "checkver": {
     "github": "https://github.com/codepulse-oss/CodePulse"
